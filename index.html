@@ -1,41 +1,249 @@
 <!DOCTYPE html>
 <html lang="en-GB">
 <head>
-<meta charset="utf-8">
-<title>Beyond the Silent Stars</title>
-<meta name="claude:search" content="Beyond the Silent Stars is a playable pixel-art space adventure game. Fly a survey ship through a star system, mine asteroids, fight pirates, board a dead station, explore two planets on foot with a jetpack, upgrade the ship and face a boss. Dark, atmospheric, retro-futuristic look with synthesised music. Works with keyboard and mouse, controller or touch.">
-<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#07070d">
-<link rel="stylesheet" href="css/style.css">
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Burgoyne Lab | UCL Institute of Ophthalmology</title>
+	<meta name="description" content="The Burgoyne Lab at the UCL Institute of Ophthalmology studies how retinal cells develop, are maintained and are disrupted in disease, and develops diagnostic tools for primary ciliary dyskinesia.">
+	<link rel="canonical" href="https://tburgoyne-lab.com/">
+	<meta property="og:type" content="website">
+	<meta property="og:title" content="Burgoyne Lab | UCL Institute of Ophthalmology">
+	<meta property="og:description" content="The Burgoyne Lab at the UCL Institute of Ophthalmology studies how retinal cells develop, are maintained and are disrupted in disease, and develops diagnostic tools for primary ciliary dyskinesia.">
+	<meta property="og:url" content="https://tburgoyne-lab.com/">
+	<meta property="og:image" content="https://tburgoyne-lab.com/images/web/share.jpg">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+	<link rel="stylesheet" href="assets/css/site.css">
+	<script>document.documentElement.className = 'js';</script>
+	<script src="assets/js/site.js" defer></script>
 </head>
 <body>
-<canvas id="game" aria-label="Game view"></canvas>
-<div id="ui" role="dialog" aria-label="Menu"></div>
-<div id="boot">Warming the engine</div>
-<!-- Plain scripts, loaded in order, so the game also runs by double-clicking this file. -->
-<script src="js/font.js"></script>
-<script src="js/core.js"></script>
-<script src="js/data.js"></script>
-<script src="js/systems.js"></script>
-<script src="js/audio.js"></script>
-<script src="js/art.js"></script>
-<script src="js/terrain.js"></script>
-<script src="js/levels.js"></script>
-<script src="js/foot.js"></script>
-<script src="js/space.js"></script>
-<script src="js/boss.js"></script>
-<script src="js/ui.js"></script>
-<script src="js/main.js"></script>
-<script>
-{
-  const boot = () => setTimeout(() => {
-    try { Game.init(); document.getElementById('boot').remove(); }
-    catch (e) { console.error(e.stack || e); document.getElementById('boot').textContent = 'The game could not start in this browser.'; }
-  }, 30);
-  const hot = window.claude && window.claude.hot;
-  if (hot && hot.snapshot) hot.snapshot(() => { if (Game.scene && !Game.scene.title) Game.autosave(true); return {}; });
-  if (document.fonts && document.fonts.load) Promise.race([document.fonts.load("22px 'Jersey 10'"), new Promise(r => setTimeout(r, 1200))]).then(boot, boot); else boot();
-}
-</script>
+	<a class="skip" href="#main">Skip to content</a>
+	<header class="top">
+		<div class="wrap">
+			<a class="name" href="./"><img src="images/favicon.svg" width="32" height="32" alt="">Burgoyne Lab</a>
+			<button class="menu plain" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+			<nav id="nav" aria-label="Main">
+				<ul>
+					<li><a href="#research">Research</a></li>
+					<li><a href="#images">Images</a></li>
+					<li><a href="#people">People</a></li>
+					<li><a href="#publications">Publications</a></li>
+					<li><a href="#software">Software</a></li>
+					<li><a href="#funding">Funding</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+
+	<main id="main">
+		<div class="hero">
+			<picture>
+				<source media="(max-width: 40rem)" srcset="images/web/banner-small.jpg">
+				<img src="images/web/banner.jpg" width="2400" height="798" fetchpriority="high" alt="Electron micrograph of a photoreceptor, with tightly stacked membrane discs on the right">
+			</picture>
+			<div class="wrap intro">
+				<div class="panel">
+					<h1>Burgoyne Lab</h1>
+					<p class="place">UCL Institute of Ophthalmology</p>
+					<p class="lead">The primary focus of the lab at the <a href="https://www.ucl.ac.uk/ioo/">UCL Institute of Ophthalmology</a> is to investigate the development and maintenance of retinal cells crucial for vision, as well as how these processes are disrupted in disease. Additionally, we collaborate with <a href="https://www.rbht.nhs.uk/">Royal Brompton Hospital</a> to better understand the airway disease <a href="https://pcdsupport.org.uk/what-is-pcd/">primary ciliary dyskinesia (PCD)</a>, and to develop new diagnostic tools.</p>
+				</div>
+			</div>
+		</div>
+
+		<!-- Research -->
+		<section id="research">
+			<div class="wrap">
+				<h2>Research</h2>
+				<div class="topics">
+				<div class="topic" id="photoreceptors">
+					<h3>Photoreceptors</h3>
+					<p>Photoreceptors are the specialised cells that detect incoming photons and transmit this information to the brain, where it is decoded to provide vision. Our research focuses on the health and development of these cells, particularly in key processes such as lipid transport, the structure and renewal of outer segment discs (the region of the photoreceptor responsible for light detection), and the organisation of mitochondria and their membrane contact sites.</p>
+				</div>
+				<div class="topic" id="RPE">
+					<h3>Retinal pigment epithelium</h3>
+					<p>The retinal pigment epithelium (RPE) is a highly pigmented layer of cells that provides essential support to the retina, particularly the photoreceptors. This includes the daily engulfment and processing of the distal portion of photoreceptor outer segments as part of the visual cycle. The RPE then recycles and transports crucial components back to photoreceptors, where they are integrated into newly forming outer segments. We are particularly interested in understanding the RPE’s role in this process, as it is vital for photoreceptor health, and its impairment can lead to vision loss.</p>
+				</div>
+				<div class="topic" id="mcs">
+					<h3>Membrane contact sites</h3>
+					<p>Membrane contact sites (MCSs) are specialised regions of close proximity between organelle membranes that facilitate communication, signalling and the exchange of molecules essential for cellular function. Our research focuses on understanding the organisation and function of MCSs within retinal cells and how disruption of these interactions contributes to retinal dysfunction and disease.</p>
+				</div>
+				<div class="topic" id="pcd">
+					<h3>Primary ciliary dyskinesia</h3>
+					<p>Motile cilia line the airway and move in a beating motion, pushing mucus containing debris and pathogens away from the lungs, helping to protect against infection. Primary ciliary dyskinesia (PCD) is a disorder affecting these cilia, resulting in an increased risk of recurring respiratory tract infections. In collaboration with <a href="https://geti.intel.com/case-study/new-computer-vision-platform-helps-clinicians-train-ai-to-recognize-a-rare-disease">Intel</a>, we are developing machine learning tools to detect ciliary defects in diagnostic images of PCD.</p>
+				</div>
+				<div class="topic" id="iman">
+					<h3>Image analysis</h3>
+					<p>To support research data analysis, we have developed several open-source programs, including imaging tools for analysing electron microscopy data and aiding in the diagnosis of PCD. You can download them from the <a href="#software">software section</a>.</p>
+				</div>
+				</div>
+			</div>
+		</section>
+
+		<!-- Images: to add one, copy a <figure> block -->
+		<section id="images">
+			<div class="wrap">
+				<h2>Images</h2>
+				<p>A selection of images linked to published work that highlight some of our research interests. This includes data that was collected when Tom Burgoyne was a PhD student and postdoc.</p>
+				<div class="gallery">
+				<figure>
+					<button class="open" type="button" data-large="images/web/Image1.jpg" aria-label="Enlarge image: Rod photoreceptor disc renewal"><img src="images/web/Image1.jpg" width="770" height="770" loading="lazy" alt="Electron tomogram slice of a rod photoreceptor with a coloured model over the stacked discs"></button>
+					<figcaption>
+						<h3>Rod photoreceptor disc renewal</h3>
+						<p>A slice from an electron tomogram that includes an overlay of a model showing the structure of the discs in the light-detecting outer segment region of a rod photoreceptor. These disc structures are replaced on a daily basis from evaginations of the plasma membrane (shown in green).</p>
+						<p><a href="https://pubmed.ncbi.nlm.nih.gov/26668363/">Read the paper<span class="vh"> on Rod photoreceptor disc renewal</span></a></p>
+					</figcaption>
+				</figure>
+				<figure>
+					<button class="open" type="button" data-large="images/web/Image4-large.jpg" aria-label="Enlarge image: Specialised arrangement of mitochondria in photoreceptors"><img src="images/web/Image4.jpg" width="1100" height="1100" loading="lazy" alt="Three modelled mitochondria in green, cyan and purple either side of two cell membranes"></button>
+					<figcaption>
+						<h3>Specialised arrangement of mitochondria in photoreceptors</h3>
+						<p>Electron tomography slice showing two photoreceptor inner segments side by side. The plasma membranes of the two cells are shown in red and blue and the mitochondria in green, cyan and purple. Strikingly, the mitochondria are in contact with the plasma membrane and they are aligned, including their cristae, to mitochondria of neighbouring photoreceptors.</p>
+						<p><a href="https://pubmed.ncbi.nlm.nih.gov/32571921/">Read the paper<span class="vh"> on Specialised arrangement of mitochondria in photoreceptors</span></a></p>
+					</figcaption>
+				</figure>
+				<figure>
+					<button class="open" type="button" data-large="images/web/Image2.jpg" aria-label="Enlarge image: Respiratory cilia"><img src="images/web/Image2.jpg" width="700" height="700" loading="lazy" alt="Cross-section of a cilium with a ring of nine microtubule doublets around a central pair"></button>
+					<figcaption>
+						<h3>Respiratory cilia</h3>
+						<p>Electron microscopy cross-sectional image of a human respiratory cilium. These cilia are hair-like projections that emanate from the surface of respiratory epithelial cells. They are a type of motile cilia that beat and push mucus that can contain debris and pathogens up the airway where it can be expelled, protecting the airway and lungs.</p>
+						<p><a href="https://pubmed.ncbi.nlm.nih.gov/22936404/">Read the paper<span class="vh"> on Respiratory cilia</span></a></p>
+					</figcaption>
+				</figure>
+				<figure>
+					<button class="open" type="button" data-large="images/web/Image6.jpg" aria-label="Enlarge image: SARS-CoV-2 virions"><img src="images/web/Image6.jpg" width="700" height="700" loading="lazy" alt="Two round virus particles beside the edge of a cell"></button>
+					<figcaption>
+						<h3>SARS-CoV-2 virions</h3>
+						<p>Severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2) virions at the surface of a human airway epithelial cell. Cells were cultured from a nasal brushing biopsy and incubated with virus for 72 hours.</p>
+						<p><a href="https://www.nature.com/articles/s41467-022-29255-y">Read the paper<span class="vh"> on SARS-CoV-2 virions</span></a></p>
+					</figcaption>
+				</figure>
+				<figure>
+					<button class="open" type="button" data-large="images/web/Image5.jpg" aria-label="Enlarge image: Immuno-gold labelling of OA1"><img src="images/web/Image5.jpg" width="700" height="700" loading="lazy" alt="Electron micrograph with small black gold particles marking the protein OA1"></button>
+					<figcaption>
+						<h3>Immuno-gold labelling of OA1</h3>
+						<p>Immuno-electron microscopy gold labelling of the protein OA1, expressed in HeLa cells. OA1 localises to multivesicular bodies as shown in this image and plays an important role in the biogenesis of melanosomes. Melanosomes are the organelles that give pigmentation to the skin, but also play a crucial role in preventing cellular damage within the eye caused by light exposure.</p>
+						<p><a href="https://pubmed.ncbi.nlm.nih.gov/24006264/">Read the paper<span class="vh"> on Immuno-gold labelling of OA1</span></a></p>
+					</figcaption>
+				</figure>
+				<figure>
+					<button class="open" type="button" data-large="images/web/Image3.jpg" aria-label="Enlarge image: Vertebrate muscle Z-band"><img src="images/web/Image3.jpg" width="1100" height="1100" loading="lazy" alt="Grey three-dimensional model of the lattice structure of a muscle Z-band"></button>
+					<figcaption>
+						<h3>Vertebrate muscle Z-band</h3>
+						<p>Muscle is formed from repeating units known as sarcomeres. At each end of the sarcomere is a dense structure known as the Z-band. This image shows the structure of small-square lattice Z-band in cardiac muscle generated from electron tomography data.</p>
+						<p><a href="https://pubmed.ncbi.nlm.nih.gov/26362007/">Read the paper<span class="vh"> on Vertebrate muscle Z-band</span></a></p>
+					</figcaption>
+				</figure>
+				</div>
+			</div>
+		</section>
+
+		<!-- People: to add someone, copy an <li> block and put their photo in people/web (500 x 575 pixels) -->
+		<section id="people">
+			<div class="wrap">
+				<h2>People</h2>
+				<ul class="people">
+				<li>
+					<img src="people/web/TomB.jpg" width="500" height="575" loading="lazy" alt="Tom Burgoyne">
+					<h3>Tom Burgoyne</h3>
+					<p>Group Leader and MRC Career Development Fellow</p>
+				</li>
+				<li>
+					<img src="people/web/MatildeN.jpg" width="500" height="575" loading="lazy" alt="Matilde Neto">
+					<h3>Matilde Neto</h3>
+					<p>Postdoctoral Fellow</p>
+				</li>
+				<li>
+					<img src="people/web/AndreaM.jpg" width="500" height="575" loading="lazy" alt="Andrea Martello">
+					<h3>Andrea Martello</h3>
+					<p>Postdoctoral Fellow</p>
+				</li>
+				<li>
+					<img src="people/web/EsmeB.jpg" width="500" height="575" loading="lazy" alt="Esme Brown">
+					<h3>Esme Brown</h3>
+					<p>PhD Student</p>
+				</li>
+				</ul>
+			</div>
+		</section>
+
+		<!-- Publications: the list is loaded from assets/publications/publications.html. Replace that file to update it. -->
+		<section id="publications">
+			<div class="wrap">
+				<h2>Publications</h2>
+				<div class="pub-tools" hidden>
+					<div>
+						<label for="pub-search">Search by title, author, journal or year</label>
+						<input id="pub-search" type="search" autocomplete="off">
+					</div>
+					<p role="status"></p>
+				</div>
+				<div id="pubs" data-src="assets/publications/publications.html"><p><a href="assets/publications/publications.html">View the full publications list</a></p></div>
+			</div>
+		</section>
+
+		<!-- Software -->
+		<section id="software">
+			<div class="wrap">
+				<h2>Software</h2>
+				<p>The following programs have been developed by Tom Burgoyne to perform data and image analysis, some of which are designed to assist in the diagnosis of primary ciliary dyskinesia (PCD).</p>
+				<ul class="tools">
+				<li>
+					<h3><a href="https://doi.org/10.5522/04/12584675.v1">Cilia Counter</a></h3>
+					<p>Assists in the quantification of ciliary defects to diagnose primary ciliary dyskinesia</p>
+				</li>
+				<li>
+					<h3><a href="https://doi.org/10.5522/04/12327839">PCD Detect</a></h3>
+					<p>Toolkit to enhance ciliary structural detail through image averaging and classification</p>
+				</li>
+				<li>
+					<h3><a href="https://rdr.ucl.ac.uk/articles/software/Gold_Particle_Analyser/22005302">Gold Particle Analyser</a></h3>
+					<p>Helps analyse gold probes in electron microscopy images</p>
+				</li>
+				<li>
+					<h3><a href="https://rdr.ucl.ac.uk/articles/software/Sequence_alignment_programs/12861257">Sequence Alignment</a></h3>
+					<p>Simple programs to align nucleotide and protein sequences</p>
+				</li>
+				<li>
+					<h3><a href="https://rdr.ucl.ac.uk/articles/software/Filename_randomiser/14369258">Filename Randomiser</a></h3>
+					<p>Randomises filenames for blinded studies</p>
+				</li>
+				</ul>
+				<p><a href="assets/software/software.html">View and download all programs on one page</a></p>
+			</div>
+		</section>
+
+		<!-- Funding -->
+		<section id="funding">
+			<div class="wrap">
+				<h2>Funding</h2>
+				<p>We would like to sincerely thank our funders for their support.</p>
+				<ul class="funders">
+				<li><a href="https://www.ukri.org/councils/mrc/"><img src="images/MRC.jpg" width="650" height="250" loading="lazy" alt="Medical Research Council"></a></li>
+				<li><a href="https://www.nihr.ac.uk/"><img src="images/NIHR.jpg" width="650" height="250" loading="lazy" alt="National Institute for Health and Care Research"></a></li>
+				<li><a href="https://moorfieldseyecharity.org.uk/"><img src="images/MEC.jpg" width="644" height="250" loading="lazy" alt="Moorfields Eye Charity"></a></li>
+				<li><a href="https://www.rbhcharity.org/"><img src="images/RBH_HH_charity.jpg" width="650" height="250" loading="lazy" alt="Royal Brompton and Harefield Hospitals Charity"></a></li>
+				</ul>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div class="wrap">
+			<p>© Tom Burgoyne. All rights reserved.</p>
+			<ul>
+				<li><a href="https://iris.ucl.ac.uk/iris/browse/profile?upi=TBURG58">UCL profile</a></li>
+				<li><a href="https://scholar.google.com/citations?hl=en&amp;user=GafJ6LMAAAAJ">Google Scholar</a></li>
+				<li><a href="https://orcid.org/0000-0002-8428-720X">ORCID</a></li>
+				<li><a href="https://www.linkedin.com/in/thomas-burgoyne-94b27a27/">LinkedIn</a></li>
+				<li><a href="https://twitter.com/BioBurgoyne">X (Twitter)</a></li>
+			</ul>
+		</div>
+	</footer>
+
+	<dialog aria-labelledby="big-title">
+		<div><span id="big-title"></span><button class="plain" type="button">Close</button></div>
+		<img alt="">
+	</dialog>
 </body>
 </html>
